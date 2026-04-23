@@ -1,0 +1,214 @@
+{
+  "users": [
+    {
+      "id": "user_0001",
+      "username": "foodie_sarah",
+      "email": "sarah.chen@email.com",
+      "password": "password123",
+      "firstName": "Sarah",
+      "lastName": "Chen",
+      "avatar": "/images/avatars/sarah_chen.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["Italian", "Mexican", "Asian"],
+        "dietaryRestrictions": ["vegetarian"],
+        "priceRange": ["$", "$$"]
+      },
+      "averageRating": 4.2,
+      "createdAt": "2023-06-15T10:30:00Z",
+      "updatedAt": "2024-01-15T14:20:00Z"
+    },
+    {
+      "id": "user_0002",
+      "username": "sf_eats_mike",
+      "email": "mike.rodriguez@email.com",
+      "password": "password123",
+      "firstName": "Mike",
+      "lastName": "Rodriguez",
+      "avatar": "/images/avatars/mike_rodriguez.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["Mexican", "American", "BBQ"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$"]
+      },
+      "averageRating": 3.8,
+      "createdAt": "2023-09-22T16:45:00Z",
+      "updatedAt": "2024-01-12T11:30:00Z"
+    },
+    {
+      "id": "user_0003",
+      "username": "greek_food_lover",
+      "email": "elena.papadopoulos@email.com",
+      "password": "password123",
+      "firstName": "Elena",
+      "lastName": "Papadopoulos",
+      "avatar": "/images/avatars/elena_papadopoulos.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["Greek", "Mediterranean", "Italian"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$", "$$$$"]
+      },
+      "averageRating": 4.5,
+      "createdAt": "2023-04-10T09:15:00Z",
+      "updatedAt": "2024-01-10T18:45:00Z"
+    },
+    {
+      "id": "user_0004",
+      "username": "bakery_enthusiast",
+      "email": "james.wilson@email.com",
+      "password": "password123",
+      "firstName": "James",
+      "lastName": "Wilson",
+      "avatar": "/images/avatars/james_wilson.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["French", "Bakery", "Breakfast"],
+        "dietaryRestrictions": ["gluten-free"],
+        "priceRange": ["$", "$$"]
+      },
+      "averageRating": 4.1,
+      "createdAt": "2023-11-05T13:20:00Z",
+      "updatedAt": "2024-01-08T10:15:00Z"
+    },
+    {
+      "id": "user_0005",
+      "username": "meat_lover_sf",
+      "email": "david.thompson@email.com",
+      "password": "password123",
+      "firstName": "David",
+      "lastName": "Thompson",
+      "avatar": "/images/avatars/david_thompson.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["American", "Steakhouse", "BBQ"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$$", "$$$$"]
+      },
+      "averageRating": 4,
+      "createdAt": "2023-12-01T19:30:00Z",
+      "updatedAt": "2024-01-14T20:10:00Z"
+    },
+    {
+      "id": "user_0006",
+      "username": "morgan_johnson_0006",
+      "email": "morgan.johnson@email.com",
+      "password": "password123",
+      "firstName": "Morgan",
+      "lastName": "Johnson",
+      "avatar": "/images/avatars/sarah_chen.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["American", "Italian"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$"]
+      },
+      "averageRating": 4,
+      "createdAt": "2025-10-03T18:08:06.585Z",
+      "updatedAt": "2025-10-03T18:08:06.585Z"
+    },
+    {
+      "id": "user_0007",
+      "username": "blake_smith_0007",
+      "email": "blake.smith@email.com",
+      "password": "password123",
+      "firstName": "Blake",
+      "lastName": "Smith",
+      "avatar": "/images/avatars/mike_rodriguez.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["American", "Italian"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$"]
+      },
+      "averageRating": 4,
+      "createdAt": "2025-10-03T18:08:06.584Z",
+      "updatedAt": "2025-10-03T18:08:06.584Z"
+    },
+    {
+      "id": "user_0008",
+      "username": "taylor_smith_0008",
+      "email": "taylor.smith@email.com",
+      "password": "password123",
+      "firstName": "Taylor",
+      "lastName": "Smith",
+      "avatar": "/images/avatars/elena_papadopoulos.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["American", "Italian"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$"]
+      },
+      "averageRating": 4,
+      "createdAt": "2025-10-03T18:08:06.584Z",
+      "updatedAt": "2025-10-03T18:08:06.584Z"
+    },
+    {
+      "id": "user_0009",
+      "username": "casey_johnson_0009",
+      "email": "casey.johnson@email.com",
+      "password": "password123",
+      "firstName": "Casey",
+      "lastName": "Johnson",
+      "avatar": "/images/avatars/james_wilson.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["American", "Italian"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$"]
+      },
+      "averageRating": 4,
+      "createdAt": "2025-10-03T18:08:06.585Z",
+      "updatedAt": "2025-10-03T18:08:06.585Z"
+    },
+    {
+      "id": "user_0010",
+      "username": "jordan_johnson_0010",
+      "email": "jordan.johnson@email.com",
+      "password": "password123",
+      "firstName": "Jordan",
+      "lastName": "Johnson",
+      "avatar": "/images/avatars/david_thompson.svg",
+      "location": {
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      "preferences": {
+        "cuisines": ["American", "Italian"],
+        "dietaryRestrictions": [],
+        "priceRange": ["$$", "$$$"]
+      },
+      "averageRating": 4,
+      "createdAt": "2025-10-03T18:08:06.585Z",
+      "updatedAt": "2025-10-03T18:08:06.585Z"
+    }
+  ]
+}

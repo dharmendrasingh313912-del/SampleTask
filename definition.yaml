@@ -1,0 +1,204 @@
+problem_id: 1004-public-user-profile-page-with-review-por-deld
+app: deld
+task:
+  prompt: 'Implement a Public User Profile Page at /users/[id] showing any user''s
+    review portfolio and statistics. This page is public (no login required).
+
+
+    **Feature Requirements:**
+
+
+    1. **Profile Header Card**: Display a profile header with large avatar (data-testid="user-profile-avatar"),
+    full name "{firstName} {lastName}" (data-testid="user-profile-name"), location
+    "{city}, {state}" (data-testid="user-profile-location"), "Member since {Month}
+    {Year}" from the user''s createdAt (data-testid="user-profile-member-since"),
+    and review count (data-testid="user-profile-review-count"). Use 880px centered
+    layout matching the /user/reviews page pattern.
+
+
+    2. **Stats Row & Paginated Reviews**: Below the header, a stats row showing: average
+    rating given computed from all the user''s reviews to 1 decimal place (data-testid="user-profile-avg-rating"),
+    most-reviewed cuisine derived from the restaurants the user reviewed (data-testid="user-profile-top-cuisine"),
+    and total photos contributed across all reviews (data-testid="user-profile-total-photos").
+    Below the stats, display paginated reviews (10 per page) using the existing ReviewCard
+    component (each card container has data-testid="review-card"), sorted most-recent-first,
+    with SecondaryPagination controls (data-testid="user-profile-pagination").
+
+
+    3. **Clickable Reviewer Names**: Update ReviewAuthorInfo in the ReviewCard molecule
+    to wrap the reviewer display name in a Next.js Link navigating to /users/[userId]
+    with data-testid="review-author-link". This link should appear everywhere ReviewCard
+    is used across the app.
+
+
+    **Routes**: /users/[id] (new public page in the (search-bar-header) layout group).
+    API: GET /api/users/[id]/reviews?page=N (new public endpoint, no auth required,
+    returns user profile data + paginated reviews + computed stats following the existing
+    searchUserReviews service pattern).'
+hint: "**Files**: 5+ files (page component, API route handler, service function, ReviewCard/ReviewAuthorInfo\
+  \ update, query options)\n\n**Authentication**: Not required for this page or API\
+  \ route\n\n  **Preferred Account**: If login is required, please use the following\
+  \ credentials:\n  - Login: sarah.chen@email.com\n  - Password: password123"
+problem_metadata:
+  task_type: feature-implementation
+  description: Implement a Public User Profile Page at /users/[id] showing any user's
+    review portfolio and stati...
+  intent: 8
+files_placement:
+- source: ../../../files/deld-0f6dec6
+  destination: /workdir/app
+graders:
+- name: eslint
+- name: tsc
+- name: playwright_test
+  args:
+    score_name: profile_header_renders_user_name_location_avatar_and_member_since_date
+    checklist_label: Profile header renders user name location avatar and member since
+      date
+    source_test_file: tests/profile_header_renders_user_name_location_avatar_and_member_since_date.spec.ts
+    destination_test_file: /workdir/app/__tests__/profile_header_renders_user_name_location_avatar_and_member_since_date.spec.ts
+    setup_files:
+    - source: tests/playwright-task.config.js
+      destination: /workdir/app/playwright.config.js
+    passing_threshold: 1.0
+- name: playwright_test
+  args:
+    score_name: stats_row_shows_computed_average_rating_top_cuisine_and_total_photos
+    checklist_label: Stats row shows computed average rating top cuisine and total
+      photos
+    source_test_file: tests/stats_row_shows_computed_average_rating_top_cuisine_and_total_photos.spec.ts
+    destination_test_file: /workdir/app/__tests__/stats_row_shows_computed_average_rating_top_cuisine_and_total_photos.spec.ts
+    setup_files:
+    - source: tests/playwright-task.config.js
+      destination: /workdir/app/playwright.config.js
+    passing_threshold: 1.0
+- name: playwright_test
+  args:
+    score_name: clicking_a_pagination_page_button_navigates_to_that_page_instead_of_resetting_to_page_1
+    checklist_label: Clicking a pagination page button navigates to that page instead
+      of resetting to page 1
+    source_test_file: tests/clicking_a_pagination_page_button_navigates_to_that_page_instead_of_resetting_to_page_1.spec.ts
+    destination_test_file: /workdir/app/__tests__/clicking_a_pagination_page_button_navigates_to_that_page_instead_of_resetting_to_page_1.spec.ts
+    setup_files:
+    - source: tests/playwright-task.config.js
+      destination: /workdir/app/playwright.config.js
+    passing_threshold: 1.0
+- name: playwright_test
+  args:
+    score_name: review_author_link_on_user_profile_page_works_on_first_direct_page_load
+    checklist_label: Review author link on user profile page works on first direct
+      page load
+    source_test_file: tests/review_author_link_on_user_profile_page_works_on_first_direct_page_load.spec.ts
+    destination_test_file: /workdir/app/__tests__/review_author_link_on_user_profile_page_works_on_first_direct_page_load.spec.ts
+    setup_files:
+    - source: tests/playwright-task.config.js
+      destination: /workdir/app/playwright.config.js
+    passing_threshold: 1.0
+- name: playwright_test
+  args:
+    score_name: pagination_displays_all_available_pages_including_pages_beyond_10
+    checklist_label: Pagination displays all available pages including pages beyond
+      10
+    source_test_file: tests/pagination_displays_all_available_pages_including_pages_beyond_10.spec.ts
+    destination_test_file: /workdir/app/__tests__/pagination_displays_all_available_pages_including_pages_beyond_10.spec.ts
+    setup_files:
+    - source: tests/playwright-task.config.js
+      destination: /workdir/app/playwright.config.js
+    passing_threshold: 1.0
+- name: playwright_test
+  args:
+    score_name: pagination_click_updates_url_consistently_without_unexpected_hash_fragments
+    checklist_label: Pagination click updates url consistently without unexpected
+      hash fragments
+    source_test_file: tests/pagination_click_updates_url_consistently_without_unexpected_hash_fragments.spec.ts
+    destination_test_file: /workdir/app/__tests__/pagination_click_updates_url_consistently_without_unexpected_hash_fragments.spec.ts
+    setup_files:
+    - source: tests/playwright-task.config.js
+      destination: /workdir/app/playwright.config.js
+    passing_threshold: 1.0
+- name: vlm
+  args:
+    score_name: screenshot_9_rate_the_user
+    screenshot_url: http://localhost:3000/users/user_0001
+    evaluation_rubric: 'Rate the user profile page header and stats layout on a scale
+      of 0 to 1:
+
+
+      0 - Profile page not rendered: No visible profile header card, missing user
+      avatar or name, no stats row visible, page shows error state, blank content,
+      or 404
+
+
+      1 - Profile page correctly rendered: A centered profile header card displays
+      a large user avatar image on the left, the user full name and city/state location
+      text, a "Member since" date, and a review count badge. Below the header card,
+      a stats row shows three stat items: average rating (numeric), top cuisine (text),
+      and total photos (numeric). The layout is centered at approximately 880px width
+      with consistent padding matching Deld page styling'
+    scale:
+    - 0
+    - 1
+    prep_script:
+    - await new Promise(resolve => setTimeout(resolve, 2000))
+    - await new Promise(resolve => { const check = () => { const avatar = document.querySelector('[data-testid="user-profile-avatar"]');
+      const name = document.querySelector('[data-testid="user-profile-name"]'); if
+      (avatar && name) resolve(); else setTimeout(check, 200); }; check(); })
+- name: vlm
+  args:
+    score_name: screenshot_10_rate_the_reviews
+    screenshot_url: http://localhost:3000/users/user_0001
+    evaluation_rubric: 'Rate the reviews list and pagination layout on a scale of
+      0 to 1:
+
+
+      0 - Reviews section not rendered: No review cards visible below the profile
+      header, no pagination controls present, page shows blank content or error in
+      the reviews area
+
+
+      1 - Reviews section correctly rendered: A vertical list of review cards is displayed,
+      each showing a star rating, review text, and reviewer information using consistent
+      ReviewCard styling. Pagination controls are visible at the bottom of the list
+      with page numbers and previous/next navigation arrows indicating the current
+      page position'
+    scale:
+    - 0
+    - 1
+    prep_script:
+    - await new Promise(resolve => setTimeout(resolve, 2000))
+    - await new Promise(resolve => { const check = () => { const cards = document.querySelectorAll('[data-testid="review-card"]');
+      if (cards.length > 0) resolve(); else setTimeout(check, 200); }; check(); })
+    - '(function() { const pagination = document.querySelector(''[data-testid="user-profile-pagination"]'');
+      if (pagination) { pagination.scrollIntoView({ behavior: ''instant'', block:
+      ''center'' }); } else { window.scrollTo(0, document.body.scrollHeight * 0.6);
+      } })()'
+    - await new Promise(resolve => setTimeout(resolve, 500))
+checklist_items:
+- Navigating to /users/[id] displays a centered profile header card showing the user's
+  avatar, full name, city and state location, membership date formatted as 'Member
+  since Month Year', and their total review count
+- Below the profile header, a stats row displays the user's average rating (to one
+  decimal place), their most-reviewed cuisine type, and the total number of photos
+  they have contributed across all reviews
+- The user's reviews appear below the stats row sorted from most recent to oldest,
+  showing 10 reviews per page with working pagination controls to navigate between
+  pages
+- The /users/[id] page is fully accessible without logging in — unauthenticated visitors
+  can view any user's profile, stats, and reviews
+- Clicking a reviewer's name on any review card anywhere in the app navigates to that
+  reviewer's public profile page at /users/[id]
+- The profile page displays accurate computed statistics — the average rating matches
+  the actual mean of all the user's review ratings, the top cuisine reflects the most
+  frequently reviewed cuisine, and the photo count matches the sum of photos across
+  all reviews
+- The API endpoint at /api/users/[id]/reviews supports page-based pagination and returns
+  correct user profile data, computed stats, and the appropriate slice of reviews
+  for the requested page
+extra_fields:
+  checklist_mode: off
+  disable_graders:
+  - tsc
+  - eslint
+  - vlm.screenshot_9_rate_the_user
+  - vlm.screenshot_10_rate_the_reviews
+  - checklist_items

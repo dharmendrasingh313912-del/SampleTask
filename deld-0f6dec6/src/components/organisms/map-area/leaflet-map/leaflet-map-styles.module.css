@@ -1,0 +1,9 @@
+@reference "../../../../app/globals.css";
+
+.map {
+  @apply w-full h-full bg-gray-100;
+}
+
+.tooltip {
+  @apply w-[265px] bg-white shadow-md rounded-lg p-3 flex flex-col overflow-hidden;
+}

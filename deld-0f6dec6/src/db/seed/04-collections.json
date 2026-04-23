@@ -1,0 +1,84 @@
+{
+  "collections": [
+    {
+      "id": "collection_0001",
+      "userId": "user_0001",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-06-15T10:30:00Z",
+      "updatedAt": "2023-06-15T10:30:00Z"
+    },
+    {
+      "id": "collection_0002",
+      "userId": "user_0002",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-09-22T16:45:00Z",
+      "updatedAt": "2023-09-22T16:45:00Z"
+    },
+    {
+      "id": "collection_0003",
+      "userId": "user_0003",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-10-05T09:15:00Z",
+      "updatedAt": "2023-10-05T09:15:00Z"
+    },
+    {
+      "id": "collection_0004",
+      "userId": "user_0004",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-11-18T13:00:00Z",
+      "updatedAt": "2023-11-18T13:00:00Z"
+    },
+    {
+      "id": "collection_0005",
+      "userId": "user_0005",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-12-02T08:20:00Z",
+      "updatedAt": "2023-12-02T08:20:00Z"
+    },
+    {
+      "id": "collection_0006",
+      "userId": "user_0006",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-07-10T12:30:00Z",
+      "updatedAt": "2023-07-10T12:30:00Z"
+    },
+    {
+      "id": "collection_0007",
+      "userId": "user_0007",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-08-25T15:45:00Z",
+      "updatedAt": "2023-08-25T15:45:00Z"
+    },
+    {
+      "id": "collection_0008",
+      "userId": "user_0008",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-09-30T10:00:00Z",
+      "updatedAt": "2023-09-30T10:00:00Z"
+    },
+    {
+      "id": "collection_0009",
+      "userId": "user_0009",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-10-14T14:30:00Z",
+      "updatedAt": "2023-10-14T14:30:00Z"
+    },
+    {
+      "id": "collection_0010",
+      "userId": "user_0010",
+      "name": "Want to go",
+      "itemCount": 0,
+      "createdAt": "2023-11-08T11:15:00Z",
+      "updatedAt": "2023-11-08T11:15:00Z"
+    }
+  ]
+}

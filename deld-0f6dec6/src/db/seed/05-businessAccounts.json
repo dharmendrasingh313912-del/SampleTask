@@ -1,0 +1,24 @@
+{
+  "businessAccounts": [
+    {
+      "id": "business_account_0001",
+      "businessName": "Sample Restaurant",
+      "businessEmail": "usert1@mailt.com",
+      "categories": ["Italian", "Pizza", "Casual Dining"],
+      "address": {
+        "address": "123 Main Street",
+        "aptSuiteOther": "Suite 100",
+        "city": "Toronto",
+        "state": "Ontario",
+        "zipCode": "M5V 3A8",
+        "country": "Canada"
+      },
+      "firstName": "John",
+      "lastName": "Doe",
+      "accountEmail": "john.doe@example.com",
+      "password": "Xqbh1234a",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    }
+  ]
+}
